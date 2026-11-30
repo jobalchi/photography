@@ -1,10 +1,9 @@
-title: Jobalchi Photography
+title: JunBo Photography
 description: A photography journal of streets, open landscapes, and small details.
-author: Jobalchi
+author: JunBo
 lang: en
 url: https://jobalchi.github.io
 baseurl: /photography
-profile_url: https://github.com/jobalchi
 exclude:
   - Gemfile
   - Gemfile.lock

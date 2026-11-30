@@ -54,7 +54,7 @@ button:not(:disabled) { cursor: pointer; }
 .brand span { color: var(--accent); }
 .site-header nav { display: flex; gap: clamp(1.25rem, 3.5vw, 3.25rem); font-size: .9375rem; }
 .site-header nav a { text-decoration: none; }
-.site-header nav a:hover, .site-footer a:hover, .about a:hover { color: var(--accent); }
+.site-header nav a:hover, .site-footer a:hover { color: var(--accent); }
 
 .hero {
   position: relative;
@@ -145,8 +145,7 @@ button:not(:disabled) { cursor: pointer; }
   padding-block: clamp(2.5rem, 5vw, 4.75rem);
   scroll-margin-top: 1.5rem;
 }
-.about p { max-width: 40ch; margin-bottom: .8rem; color: var(--muted); }
-.about a { font-size: .9375rem; }
+.about p { max-width: 40ch; color: var(--muted); }
 .site-footer {
   display: flex;
   justify-content: space-between;
