@@ -1,7 +1,5 @@
 "use strict";
 
-const filters = document.querySelector(".filters");
-const filterButtons = Array.from(filters.querySelectorAll("button"));
 const toggle = document.querySelector(".gallery-toggle");
 const albumGrid = document.querySelector(".photo-grid");
 const expandedGallery = document.querySelector("#expanded-photos");
@@ -9,10 +7,8 @@ const albums = Array.from(albumGrid.querySelectorAll(".photo-card"), (card) => (
   card,
   section: document.getElementById(card.dataset.album)
 }));
-const status = document.querySelector("#gallery-status");
 
 if (albums.length > 0) {
-  filters.hidden = false;
   toggle.hidden = false;
 
   toggle.addEventListener("click", () => {
@@ -22,24 +18,6 @@ if (albums.length > 0) {
     toggle.setAttribute("aria-expanded", String(expanded));
     toggle.textContent = expanded ? "Collapse photos" : "Expand photos";
   });
-
-  for (const button of filterButtons) {
-    button.addEventListener("click", () => {
-      const category = button.dataset.filter;
-      filterButtons.forEach((filter) => filter.setAttribute("aria-pressed", String(filter === button)));
-      let count = 0;
-      for (const { card, section } of albums) {
-        const visible = category === "all" || card.dataset.category === category;
-        card.hidden = !visible;
-        section.hidden = !visible;
-        if (visible) count++;
-      }
-      status.classList.toggle("sr-only", count > 0);
-      status.textContent = count === 0
-        ? "No albums in this category yet."
-        : `${count} ${count === 1 ? "album" : "albums"} shown`;
-    });
-  }
 }
 
 const dialog = document.querySelector(".lightbox");

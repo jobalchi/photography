@@ -18,30 +18,17 @@ layout: default
 <section class="gallery" id="work" aria-labelledby="gallery-title">
   <div class="section-heading">
     <h2 class="handwriting" id="gallery-title">Selected Frames</h2>
-    <div class="gallery-controls">
-      <div class="filters" role="group" aria-label="Filter albums" hidden>
-        <button type="button" data-filter="all" aria-pressed="true">All</button>
-        {% for category in portfolio.categories %}
-        <button type="button" data-filter="{{ category.key | escape }}" aria-pressed="false">{{ category.label | escape }}</button>
-        {% endfor %}
-      </div>
-      <button class="gallery-toggle" type="button" aria-controls="expanded-photos" aria-expanded="false" hidden>Expand photos</button>
-    </div>
+    <button class="gallery-toggle" type="button" aria-controls="expanded-photos" aria-expanded="false" hidden>Expand photos</button>
   </div>
-  <p class="gallery-status sr-only" id="gallery-status" role="status"></p>
   <div class="photo-grid">
     {% for album in portfolio.albums %}
     {% assign first_photo = album.photos | first %}
-    {% assign category = portfolio.categories | where: 'key', album.category | first %}
-    <figure class="photo-card" data-album="expanded-album-{{ forloop.index }}" data-category="{{ album.category | escape }}" data-camera="{{ album.camera | escape }}">
+    <figure class="photo-card" data-album="expanded-album-{{ forloop.index }}" data-camera="{{ album.camera | escape }}">
       <a class="photo-link" href="{{ first_photo.image | relative_url }}">
         <img src="{{ album.thumbnail | relative_url }}" width="{{ album.width }}" height="{{ album.height }}" alt="" loading="lazy" decoding="async">
         <span class="album-label" dir="auto">{{ album.title | escape }}</span>
       </a>
-      <figcaption class="album-meta">
-        <span>{{ album.parent_folder | escape }}</span>
-        <span>{{ category.label | escape }}</span>
-      </figcaption>
+      <figcaption class="album-meta">{{ album.parent_folder | escape }}</figcaption>
     </figure>
     {% endfor %}
   </div>

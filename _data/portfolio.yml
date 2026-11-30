@@ -6,18 +6,9 @@ cover:
   small_width: 960
   alt: Black-and-white photograph of waves breaking on a pebble beach beneath a cloudy sky
 
-categories:
-  - key: landscapes
-    label: Landscapes
-  - key: streets
-    label: Streets
-  - key: details
-    label: Details
-
 albums:
   - title: Nov Daegu
     parent_folder: 2026 South Korea
-    category: streets
     camera: Fujifilm XF10
     thumbnail: /assets/images/daegu-2026-11/dscf0811-thumb.webp
     width: 900
@@ -79,7 +70,6 @@ albums:
 
   - title: Oct Melaka
     parent_folder: 2025 Malaysia
-    category: streets
     camera: Fujifilm X-T100
     thumbnail: /assets/images/melaka-2025-10/dscf2980-thumb.webp
     width: 900
@@ -135,7 +125,6 @@ albums:
 
   - title: Nov Ulsan
     parent_folder: 2024 South Korea
-    category: landscapes
     camera: Fujifilm X-T100
     thumbnail: /assets/images/ulsan-2024-11/dscf1329-thumb.webp
     width: 900
