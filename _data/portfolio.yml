@@ -4,9 +4,9 @@ cover:
   image: /assets/images/shoreline.webp
   small: /assets/images/shoreline-small.webp
   width: 2000
-  height: 1325
+  height: 1333
   small_width: 960
-  alt: A figure on a beach beside a dark rock and breaking waves
+  alt: Black-and-white photograph of waves breaking on a pebble beach beneath a cloudy sky
 
 categories:
   - key: landscapes
