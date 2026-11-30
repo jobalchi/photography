@@ -9,6 +9,8 @@ cover:
   alt: Black-and-white photograph of waves breaking on a pebble beach beneath a cloudy sky
 
 categories:
+  - key: daegu
+    label: Daegu
   - key: landscapes
     label: Landscapes
   - key: streets
@@ -17,6 +19,78 @@ categories:
     label: Details
 
 photos:
+  - title: Twin Spires
+    category: daegu
+    image: /assets/images/daegu-2026-11/dscf0811.webp
+    thumbnail: /assets/images/daegu-2026-11/dscf0811-thumb.webp
+    width: 900
+    height: 600
+    alt: Two church spires rise behind low buildings framed by evergreen branches
+
+  - title: Sunlit Lattice
+    category: daegu
+    image: /assets/images/daegu-2026-11/dscf0881.webp
+    thumbnail: /assets/images/daegu-2026-11/dscf0881-thumb.webp
+    width: 900
+    height: 600
+    alt: Sunlight crosses a red wooden pillar and green lattice doors
+
+  - title: A Strip of Sky
+    category: daegu
+    image: /assets/images/daegu-2026-11/dscf0839.webp
+    thumbnail: /assets/images/daegu-2026-11/dscf0839-thumb.webp
+    width: 900
+    height: 600
+    alt: Blue sky and white clouds between dark red and ochre surfaces
+
+  - title: Diagonal Shadow
+    category: daegu
+    image: /assets/images/daegu-2026-11/dscf0841.webp
+    thumbnail: /assets/images/daegu-2026-11/dscf0841-thumb.webp
+    width: 600
+    height: 900
+    alt: A diagonal shadow falls across a brick wall below a white facade
+
+  - title: Around the Bend
+    category: daegu
+    image: /assets/images/daegu-2026-11/dscf0864.webp
+    thumbnail: /assets/images/daegu-2026-11/dscf0864-thumb.webp
+    width: 600
+    height: 900
+    alt: A narrow street curves past rows of shopfronts in Daegu
+
+  - title: Arched Window
+    category: daegu
+    image: /assets/images/daegu-2026-11/dscf0757.webp
+    thumbnail: /assets/images/daegu-2026-11/dscf0757-thumb.webp
+    width: 900
+    height: 600
+    alt: A black arched window and a pale door set into a red brick wall
+
+  - title: Doorway and Vines
+    category: daegu
+    image: /assets/images/daegu-2026-11/dscf0761.webp
+    thumbnail: /assets/images/daegu-2026-11/dscf0761-thumb.webp
+    width: 900
+    height: 600
+    alt: A black door framed by a white facade, bare vines, and a hedge
+
+  - title: Painted Eaves
+    category: daegu
+    image: /assets/images/daegu-2026-11/dscf0871.webp
+    thumbnail: /assets/images/daegu-2026-11/dscf0871-thumb.webp
+    width: 600
+    height: 900
+    alt: The painted eaves of a traditional Korean roof against a blue sky
+
+  - title: November Leaves
+    category: daegu
+    image: /assets/images/daegu-2026-11/dscf0891.webp
+    thumbnail: /assets/images/daegu-2026-11/dscf0891-thumb.webp
+    width: 600
+    height: 900
+    alt: Orange leaves frame a park and high-rise buildings in the distance
+
   - title: The Headland
     category: landscapes
     image: /assets/images/headland.webp
