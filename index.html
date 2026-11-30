@@ -1,0 +1,74 @@
+---
+layout: default
+---
+{% assign portfolio = site.data.portfolio %}
+{% assign cover = portfolio.cover %}
+<section class="hero" aria-labelledby="page-title">
+  <img class="hero-image" src="{{ cover.image | relative_url }}"
+       srcset="{{ cover.small | relative_url }} {{ cover.small_width }}w, {{ cover.image | relative_url }} {{ cover.width }}w"
+       sizes="(max-width: 719px) calc(100vw - 32px), (max-width: 1434px) 92vw, 1320px"
+       width="{{ cover.width }}" height="{{ cover.height }}" alt="{{ cover.alt | escape }}" fetchpriority="high">
+  <div class="hero-copy">
+    <p>A photo journal</p>
+    <h1 class="handwriting" id="page-title">Between Places</h1>
+    <a class="hero-link" href="#work">Explore the gallery</a>
+  </div>
+</section>
+
+<section class="gallery" id="work" aria-labelledby="gallery-title">
+  <div class="section-heading">
+    <h2 class="handwriting" id="gallery-title">Selected Frames</h2>
+    <div class="filters" role="group" aria-label="Filter photographs" hidden>
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      {% for category in portfolio.categories %}
+      <button type="button" data-filter="{{ category.key | escape }}" aria-pressed="false">{{ category.label | escape }}</button>
+      {% endfor %}
+    </div>
+  </div>
+  {% if portfolio.demo %}
+  <p class="gallery-note">Sample photographs from Unsplash.</p>
+  {% endif %}
+  <p class="sr-only" id="gallery-status" role="status"></p>
+  <div class="photo-grid">
+    {% for photo in portfolio.photos %}
+    {% assign category = portfolio.categories | where: 'key', photo.category | first %}
+    <figure class="photo-card" data-category="{{ photo.category | escape }}">
+      <a class="photo-link" href="{{ photo.image | relative_url }}" data-title="{{ photo.title | escape }}" data-caption="{{ category.label | escape }}" aria-label="View {{ photo.title | escape }}">
+        <img src="{{ photo.thumbnail | relative_url }}" width="{{ photo.width }}" height="{{ photo.height }}" alt="{{ photo.alt | escape }}" loading="lazy" decoding="async">
+      </a>
+      <figcaption>
+        <span>{{ photo.title | escape }}</span>
+        <span>{{ category.label | escape }}</span>
+      </figcaption>
+    </figure>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="about" id="about" aria-labelledby="about-title">
+  <h2 class="handwriting" id="about-title">Behind the Camera</h2>
+  <div>
+    <p>Between Places is Jobalchi’s photo journal. It brings together changing landscapes, city streets, and the details in between.</p>
+    <a href="{{ site.profile_url }}">Find me on GitHub</a>
+  </div>
+</section>
+
+<dialog class="lightbox" aria-labelledby="lightbox-title">
+  <div class="lightbox-header">
+    <div>
+      <h2 id="lightbox-title"></h2>
+      <p class="lightbox-caption"></p>
+    </div>
+    <form method="dialog">
+      <button type="submit" class="lightbox-close" autofocus>Close <span aria-hidden="true">×</span></button>
+    </form>
+  </div>
+  <div class="lightbox-image">
+    <img alt="">
+  </div>
+  <div class="lightbox-footer">
+    <button type="button" data-step="-1">Previous</button>
+    <p class="lightbox-count" role="status"></p>
+    <button type="button" data-step="1">Next</button>
+  </div>
+</dialog>

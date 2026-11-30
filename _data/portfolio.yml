@@ -1,0 +1,74 @@
+demo: true
+
+cover:
+  image: /assets/images/shoreline.webp
+  small: /assets/images/shoreline-small.webp
+  width: 2000
+  height: 1325
+  small_width: 960
+  alt: A figure on a beach beside a dark rock and breaking waves
+
+categories:
+  - key: landscapes
+    label: Landscapes
+  - key: streets
+    label: Streets
+  - key: details
+    label: Details
+
+photos:
+  - title: The Headland
+    category: landscapes
+    image: /assets/images/headland.webp
+    thumbnail: /assets/images/headland-thumb.webp
+    width: 900
+    height: 600
+    alt: Waves breaking below a sloping cliff on a rocky coastline
+
+  - title: Between Buildings
+    category: streets
+    image: /assets/images/city-street.webp
+    thumbnail: /assets/images/city-street-thumb.webp
+    width: 900
+    height: 600
+    alt: A shadowed street framing glass buildings in the distance
+
+  - title: After the Snow
+    category: landscapes
+    image: /assets/images/snowfall.webp
+    thumbnail: /assets/images/snowfall-thumb.webp
+    width: 900
+    height: 600
+    alt: Snow-covered slopes and scattered trees beneath heavy clouds
+
+  - title: Drifting
+    category: details
+    image: /assets/images/drifting.webp
+    thumbnail: /assets/images/drifting-thumb.webp
+    width: 900
+    height: 600
+    alt: Thin branches and reddish leaves reflected in still blue water
+
+  - title: Lanterns at Night
+    category: details
+    image: /assets/images/lanterns.webp
+    thumbnail: /assets/images/lanterns-thumb.webp
+    width: 900
+    height: 599
+    alt: Orange lanterns floating against a dark night sky
+
+  - title: Through the Rock
+    category: landscapes
+    image: /assets/images/rock-formation.webp
+    thumbnail: /assets/images/rock-formation-thumb.webp
+    width: 675
+    height: 900
+    alt: A small figure standing under a naturally formed rock arch
+
+  - title: Across the River
+    category: streets
+    image: /assets/images/river-crossing.webp
+    thumbnail: /assets/images/river-crossing-thumb.webp
+    width: 900
+    height: 656
+    alt: A red suspension bridge crossing blue water above a row of rooftops

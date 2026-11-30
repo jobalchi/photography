@@ -1,0 +1,12 @@
+title: Jobalchi Photography
+description: A photography journal of streets, open landscapes, and small details.
+author: Jobalchi
+lang: en
+url: https://jobalchi.github.io
+baseurl: /photography
+profile_url: https://github.com/jobalchi
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
