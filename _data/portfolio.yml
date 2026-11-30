@@ -1,5 +1,3 @@
-demo: true
-
 cover:
   image: /assets/images/shoreline.webp
   small: /assets/images/shoreline-small.webp
@@ -9,8 +7,6 @@ cover:
   alt: Black-and-white photograph of waves breaking on a pebble beach beneath a cloudy sky
 
 categories:
-  - key: daegu
-    label: Daegu
   - key: landscapes
     label: Landscapes
   - key: streets
@@ -18,131 +14,165 @@ categories:
   - key: details
     label: Details
 
-photos:
-  - title: Twin Spires
-    category: daegu
-    image: /assets/images/daegu-2026-11/dscf0811.webp
+albums:
+  - title: Nov Daegu
+    parent_folder: 2026 South Korea
+    category: streets
+    camera: Fujifilm XF10
     thumbnail: /assets/images/daegu-2026-11/dscf0811-thumb.webp
     width: 900
     height: 600
-    alt: Two church spires rise behind low buildings framed by evergreen branches
+    photos:
+      - image: /assets/images/daegu-2026-11/dscf0811.webp
+        thumbnail: /assets/images/daegu-2026-11/dscf0811-thumb.webp
+        width: 900
+        height: 600
+        alt: Two church spires rise behind low buildings framed by evergreen branches
 
-  - title: Sunlit Lattice
-    category: daegu
-    image: /assets/images/daegu-2026-11/dscf0881.webp
-    thumbnail: /assets/images/daegu-2026-11/dscf0881-thumb.webp
-    width: 900
-    height: 600
-    alt: Sunlight crosses a red wooden pillar and green lattice doors
+      - image: /assets/images/daegu-2026-11/dscf0881.webp
+        thumbnail: /assets/images/daegu-2026-11/dscf0881-thumb.webp
+        width: 900
+        height: 600
+        alt: Sunlight crosses a red wooden pillar and green lattice doors
 
-  - title: A Strip of Sky
-    category: daegu
-    image: /assets/images/daegu-2026-11/dscf0839.webp
-    thumbnail: /assets/images/daegu-2026-11/dscf0839-thumb.webp
-    width: 900
-    height: 600
-    alt: Blue sky and white clouds between dark red and ochre surfaces
+      - image: /assets/images/daegu-2026-11/dscf0839.webp
+        thumbnail: /assets/images/daegu-2026-11/dscf0839-thumb.webp
+        width: 900
+        height: 600
+        alt: Blue sky and white clouds between dark red and ochre surfaces
 
-  - title: Diagonal Shadow
-    category: daegu
-    image: /assets/images/daegu-2026-11/dscf0841.webp
-    thumbnail: /assets/images/daegu-2026-11/dscf0841-thumb.webp
-    width: 600
-    height: 900
-    alt: A diagonal shadow falls across a brick wall below a white facade
+      - image: /assets/images/daegu-2026-11/dscf0841.webp
+        thumbnail: /assets/images/daegu-2026-11/dscf0841-thumb.webp
+        width: 600
+        height: 900
+        alt: A diagonal shadow falls across a brick wall below a white facade
 
-  - title: Around the Bend
-    category: daegu
-    image: /assets/images/daegu-2026-11/dscf0864.webp
-    thumbnail: /assets/images/daegu-2026-11/dscf0864-thumb.webp
-    width: 600
-    height: 900
-    alt: A narrow street curves past rows of shopfronts in Daegu
+      - image: /assets/images/daegu-2026-11/dscf0864.webp
+        thumbnail: /assets/images/daegu-2026-11/dscf0864-thumb.webp
+        width: 600
+        height: 900
+        alt: A narrow street curves past rows of shopfronts in Daegu
 
-  - title: Arched Window
-    category: daegu
-    image: /assets/images/daegu-2026-11/dscf0757.webp
-    thumbnail: /assets/images/daegu-2026-11/dscf0757-thumb.webp
-    width: 900
-    height: 600
-    alt: A black arched window and a pale door set into a red brick wall
+      - image: /assets/images/daegu-2026-11/dscf0757.webp
+        thumbnail: /assets/images/daegu-2026-11/dscf0757-thumb.webp
+        width: 900
+        height: 600
+        alt: A black arched window and a pale door set into a red brick wall
 
-  - title: Doorway and Vines
-    category: daegu
-    image: /assets/images/daegu-2026-11/dscf0761.webp
-    thumbnail: /assets/images/daegu-2026-11/dscf0761-thumb.webp
-    width: 900
-    height: 600
-    alt: A black door framed by a white facade, bare vines, and a hedge
+      - image: /assets/images/daegu-2026-11/dscf0761.webp
+        thumbnail: /assets/images/daegu-2026-11/dscf0761-thumb.webp
+        width: 900
+        height: 600
+        alt: A black door framed by a white facade, bare vines, and a hedge
 
-  - title: Painted Eaves
-    category: daegu
-    image: /assets/images/daegu-2026-11/dscf0871.webp
-    thumbnail: /assets/images/daegu-2026-11/dscf0871-thumb.webp
-    width: 600
-    height: 900
-    alt: The painted eaves of a traditional Korean roof against a blue sky
+      - image: /assets/images/daegu-2026-11/dscf0871.webp
+        thumbnail: /assets/images/daegu-2026-11/dscf0871-thumb.webp
+        width: 600
+        height: 900
+        alt: The painted eaves of a traditional Korean roof against a blue sky
 
-  - title: November Leaves
-    category: daegu
-    image: /assets/images/daegu-2026-11/dscf0891.webp
-    thumbnail: /assets/images/daegu-2026-11/dscf0891-thumb.webp
-    width: 600
-    height: 900
-    alt: Orange leaves frame a park and high-rise buildings in the distance
+      - image: /assets/images/daegu-2026-11/dscf0891.webp
+        thumbnail: /assets/images/daegu-2026-11/dscf0891-thumb.webp
+        width: 600
+        height: 900
+        alt: Orange leaves frame a park and high-rise buildings in the distance
 
-  - title: The Headland
-    category: landscapes
-    image: /assets/images/headland.webp
-    thumbnail: /assets/images/headland-thumb.webp
-    width: 900
-    height: 600
-    alt: Waves breaking below a sloping cliff on a rocky coastline
-
-  - title: Between Buildings
+  - title: Oct Melaka
+    parent_folder: 2025 Malaysia
     category: streets
-    image: /assets/images/city-street.webp
-    thumbnail: /assets/images/city-street-thumb.webp
+    camera: Fujifilm X-T100
+    thumbnail: /assets/images/melaka-2025-10/dscf2980-thumb.webp
     width: 900
     height: 600
-    alt: A shadowed street framing glass buildings in the distance
+    photos:
+      - image: /assets/images/melaka-2025-10/dscf2980.webp
+        thumbnail: /assets/images/melaka-2025-10/dscf2980-thumb.webp
+        width: 900
+        height: 600
+        alt: A barred window and a red stop sign beside a weathered coral wall
 
-  - title: After the Snow
+      - image: /assets/images/melaka-2025-10/dscf2976.webp
+        thumbnail: /assets/images/melaka-2025-10/dscf2976-thumb.webp
+        width: 400
+        height: 600
+        alt: Green shutters frame a dark window with patterned fabric at the sill
+
+      - image: /assets/images/melaka-2025-10/dscf3031.webp
+        thumbnail: /assets/images/melaka-2025-10/dscf3031-thumb.webp
+        width: 400
+        height: 600
+        alt: A carved stone fountain seen through green leaves
+
+      - image: /assets/images/melaka-2025-10/dscf3040.webp
+        thumbnail: /assets/images/melaka-2025-10/dscf3040-thumb.webp
+        width: 400
+        height: 600
+        alt: An old stone arch frames a walkway, two figures, and distant towers
+
+      - image: /assets/images/melaka-2025-10/dscf3047.webp
+        thumbnail: /assets/images/melaka-2025-10/dscf3047-thumb.webp
+        width: 400
+        height: 600
+        alt: Green treetops framed by a rectangular opening in a dark wall
+
+      - image: /assets/images/melaka-2025-10/dscf3055.webp
+        thumbnail: /assets/images/melaka-2025-10/dscf3055-thumb.webp
+        width: 600
+        height: 400
+        alt: A person painting a row of colorful buildings in a sketchbook
+
+      - image: /assets/images/melaka-2025-10/dscf3066.webp
+        thumbnail: /assets/images/melaka-2025-10/dscf3066-thumb.webp
+        width: 600
+        height: 400
+        alt: A domed mosque at the water's edge beneath a streaked evening sky
+
+      - image: /assets/images/melaka-2025-10/dscf3072.webp
+        thumbnail: /assets/images/melaka-2025-10/dscf3072-thumb.webp
+        width: 400
+        height: 600
+        alt: Two illuminated silver towers seen from below at night
+
+  - title: Nov Ulsan
+    parent_folder: 2024 South Korea
     category: landscapes
-    image: /assets/images/snowfall.webp
-    thumbnail: /assets/images/snowfall-thumb.webp
+    camera: Fujifilm X-T100
+    thumbnail: /assets/images/ulsan-2024-11/dscf1329-thumb.webp
     width: 900
     height: 600
-    alt: Snow-covered slopes and scattered trees beneath heavy clouds
+    photos:
+      - image: /assets/images/ulsan-2024-11/dscf1329.webp
+        thumbnail: /assets/images/ulsan-2024-11/dscf1329-thumb.webp
+        width: 900
+        height: 600
+        alt: Dark rocks and a pole reflected in still water beneath a clear blue sky
 
-  - title: Drifting
-    category: details
-    image: /assets/images/drifting.webp
-    thumbnail: /assets/images/drifting-thumb.webp
-    width: 900
-    height: 600
-    alt: Thin branches and reddish leaves reflected in still blue water
+      - image: /assets/images/ulsan-2024-11/dscf1315.webp
+        thumbnail: /assets/images/ulsan-2024-11/dscf1315-thumb.webp
+        width: 600
+        height: 400
+        alt: Visitors on a pebble beach with a yellow marker out at sea
 
-  - title: Lanterns at Night
-    category: details
-    image: /assets/images/lanterns.webp
-    thumbnail: /assets/images/lanterns-thumb.webp
-    width: 900
-    height: 599
-    alt: Orange lanterns floating against a dark night sky
+      - image: /assets/images/ulsan-2024-11/dscf1319.webp
+        thumbnail: /assets/images/ulsan-2024-11/dscf1319-thumb.webp
+        width: 600
+        height: 400
+        alt: A breaking wave rolls onto a dark pebble beach beneath scattered clouds
 
-  - title: Through the Rock
-    category: landscapes
-    image: /assets/images/rock-formation.webp
-    thumbnail: /assets/images/rock-formation-thumb.webp
-    width: 675
-    height: 900
-    alt: A small figure standing under a naturally formed rock arch
+      - image: /assets/images/ulsan-2024-11/dscf1343.webp
+        thumbnail: /assets/images/ulsan-2024-11/dscf1343-thumb.webp
+        width: 600
+        height: 400
+        alt: Three people by a low stone seawall overlooking the ocean
 
-  - title: Across the River
-    category: streets
-    image: /assets/images/river-crossing.webp
-    thumbnail: /assets/images/river-crossing-thumb.webp
-    width: 900
-    height: 656
-    alt: A red suspension bridge crossing blue water above a row of rooftops
+      - image: /assets/images/ulsan-2024-11/dscf1349.webp
+        thumbnail: /assets/images/ulsan-2024-11/dscf1349-thumb.webp
+        width: 600
+        height: 400
+        alt: White sea foam breaks over dark shoreline rocks
+
+      - image: /assets/images/ulsan-2024-11/dscf1358.webp
+        thumbnail: /assets/images/ulsan-2024-11/dscf1358-thumb.webp
+        width: 600
+        height: 400
+        alt: Apartment towers across a river at dusk beside an empty path

@@ -18,29 +18,51 @@ layout: default
 <section class="gallery" id="work" aria-labelledby="gallery-title">
   <div class="section-heading">
     <h2 class="handwriting" id="gallery-title">Selected Frames</h2>
-    <div class="filters" role="group" aria-label="Filter photographs" hidden>
-      <button type="button" data-filter="all" aria-pressed="true">All</button>
-      {% for category in portfolio.categories %}
-      <button type="button" data-filter="{{ category.key | escape }}" aria-pressed="false">{{ category.label | escape }}</button>
-      {% endfor %}
+    <div class="gallery-controls">
+      <div class="filters" role="group" aria-label="Filter albums" hidden>
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        {% for category in portfolio.categories %}
+        <button type="button" data-filter="{{ category.key | escape }}" aria-pressed="false">{{ category.label | escape }}</button>
+        {% endfor %}
+      </div>
+      <button class="gallery-toggle" type="button" aria-controls="expanded-photos" aria-expanded="false" hidden>Expand photos</button>
     </div>
   </div>
-  {% if portfolio.demo %}
-  <p class="gallery-note">The gallery also includes sample photographs from Unsplash.</p>
-  {% endif %}
-  <p class="sr-only" id="gallery-status" role="status"></p>
+  <p class="gallery-status sr-only" id="gallery-status" role="status"></p>
   <div class="photo-grid">
-    {% for photo in portfolio.photos %}
-    {% assign category = portfolio.categories | where: 'key', photo.category | first %}
-    <figure class="photo-card" data-category="{{ photo.category | escape }}">
-      <a class="photo-link" href="{{ photo.image | relative_url }}" data-title="{{ photo.title | escape }}" data-caption="{{ category.label | escape }}" aria-label="View {{ photo.title | escape }}">
-        <img src="{{ photo.thumbnail | relative_url }}" width="{{ photo.width }}" height="{{ photo.height }}" alt="{{ photo.alt | escape }}" loading="lazy" decoding="async">
+    {% for album in portfolio.albums %}
+    {% assign first_photo = album.photos | first %}
+    {% assign category = portfolio.categories | where: 'key', album.category | first %}
+    <figure class="photo-card" data-album="expanded-album-{{ forloop.index }}" data-category="{{ album.category | escape }}" data-camera="{{ album.camera | escape }}">
+      <a class="photo-link" href="{{ first_photo.image | relative_url }}">
+        <img src="{{ album.thumbnail | relative_url }}" width="{{ album.width }}" height="{{ album.height }}" alt="" loading="lazy" decoding="async">
+        <span class="album-label" dir="auto">{{ album.title | escape }}</span>
       </a>
-      <figcaption>
-        <span>{{ photo.title | escape }}</span>
+      <figcaption class="album-meta">
+        <span>{{ album.parent_folder | escape }}</span>
         <span>{{ category.label | escape }}</span>
       </figcaption>
     </figure>
+    {% endfor %}
+  </div>
+  <div class="expanded-gallery" id="expanded-photos" hidden>
+    {% for album in portfolio.albums %}
+    <section class="expanded-album" id="expanded-album-{{ forloop.index }}" aria-labelledby="expanded-title-{{ forloop.index }}">
+      <h3 class="handwriting" id="expanded-title-{{ forloop.index }}">{{ album.title | escape }}</h3>
+      <div class="expanded-grid">
+        {% for photo in album.photos %}
+        {% assign photo_width = photo.width | default: 3 %}
+        {% assign photo_height = photo.height | default: 2 %}
+        {% assign photo_ratio = photo_width | times: 1.0 | divided_by: photo_height %}
+        <a class="expanded-photo" href="{{ photo.image | relative_url }}"
+           style="--photo-index: {{ forloop.index0 }}; --photo-ratio: {{ photo_ratio }}">
+          <img src="{{ photo.thumbnail | default: photo.image | relative_url }}"
+               {% if photo.width and photo.height %}width="{{ photo.width }}" height="{{ photo.height }}"{% endif %}
+               alt="{{ photo.alt | escape }}" loading="lazy" decoding="async">
+        </a>
+        {% endfor %}
+      </div>
+    </section>
     {% endfor %}
   </div>
 </section>
@@ -52,9 +74,9 @@ layout: default
 
 <dialog class="lightbox" aria-labelledby="lightbox-title">
   <div class="lightbox-header">
-    <div>
+    <div class="lightbox-heading">
       <h2 id="lightbox-title"></h2>
-      <p class="lightbox-caption"></p>
+      <span class="lightbox-camera" hidden></span>
     </div>
     <form method="dialog">
       <button type="submit" class="lightbox-close" autofocus>Close <span aria-hidden="true">×</span></button>
